@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Entry Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Student Entry</h1>
+    <form id="entryForm">
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="text" id="room" placeholder="Room Number" required>
+      <select id="year" required>
+        <option value="">Select Year</option>
+        <option value="1">1st Year</option>
+        <option value="2">2nd Year</option>
+        <option value="3">3rd Year</option>
+        <option value="4">4th Year</option>
+      </select>
+      <div class="radio-group">
+        <label><input type="radio" name="pref" value="Veg" required> Veg</label>
+        <label><input type="radio" name="pref" value="Non‑Veg" required> Non‑Veg</label>
+      </div>
+   <button type="submit">Submit</button>
+    </form>
+    <div id="status"></div>
+  </div>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
